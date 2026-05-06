@@ -1,0 +1,76 @@
+@media screen and (max-width: 648px) {
+  .home button {
+    display: block;
+    width: 100%;
+  }
+  .hero-badge {
+    left: -10px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .heading h2,
+  .heading p {
+    font-size: 30px;
+  }
+}
+.what-we-do {
+  position: relative;
+}
+.what-we-do::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  max-width: 600px;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--main-color) 20%,
+    var(--main-color) 80%,
+    transparent
+  );
+  box-shadow:
+    0 0 10px var(--main-color),
+    0 0 20px #cbfe1c4d;
+}
+
+@media screen and (max-width: 992px) {
+  .navbar-nav {
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+    border-top: 1px solid rgba(128, 128, 128, 0.2);
+  }
+  .home .container {
+    padding-top: 20px;
+    margin-top: 20px;
+  }
+  h1 {
+    font-size: 50px;
+  }
+  .home {
+    text-align: center;
+    padding-bottom: 40px;
+  }
+  .home .hero-text p {
+    margin: 20px auto;
+  }
+  .home .btn-shine {
+    margin-right: 10px;
+  }
+  .home button {
+    margin-block: 20px;
+  }
+  .hero-badge {
+    left: -40px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .home .container {
+    padding-top: 60px;
+    margin-top: 60px;
+  }
+}
