@@ -903,7 +903,7 @@
             <div class="col-lg-6">
               <div class="contact-card bg-custom rounded-4 p-5">
                 <h3 class="text-white fs-5 mb-3">Send us a Message</h3>
-                <form action="">
+                <form action="https://formspree.io/f/xkoagdgn" method="POST">
                   <div class="row gy-4">
                     <div class="col-md-6">
                       <label for="fname">First Name</label>
@@ -912,6 +912,7 @@
                         id="fname"
                         placeholder="your first name"
                         class="form-control"
+                        name="First Name"
                       />
                     </div>
                     <div class="col-md-6">
@@ -921,6 +922,7 @@
                         id="lname"
                         placeholder="your last name"
                         class="form-control"
+                        name="Last Name"
                       />
                     </div>
                     <div class="col-12">
@@ -930,12 +932,13 @@
                         id="email"
                         placeholder="your Email"
                         class="form-control"
+                        name="Email"
                       />
                     </div>
                     <div class="col-12">
                       <label for="subject">Subject</label>
                       <select
-                        name=""
+                        name="Subject"
                         id="subject"
                         class="form-select text-white"
                       >
@@ -948,8 +951,8 @@
                     <div class="col-12">
                       <label for="message">Message</label>
                       <textarea
-                        name=""
-                        id=""
+                        name="Message"
+                        id="message"
                         rows="5"
                         placeholder="message"
                         class="form-control"
