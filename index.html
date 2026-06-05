@@ -903,7 +903,11 @@
             <div class="col-lg-6">
               <div class="contact-card bg-custom rounded-4 p-5">
                 <h3 class="text-white fs-5 mb-3">Send us a Message</h3>
-                <form action="https://formspree.io/f/xkoagdgn" method="POST">
+                <form
+                  id="contact-form"
+                  action="https://formspree.io/f/xkoagdgn"
+                  method="POST"
+                >
                   <div class="row gy-4">
                     <div class="col-md-6">
                       <label for="fname">First Name</label>
@@ -913,6 +917,7 @@
                         placeholder="your first name"
                         class="form-control"
                         name="First Name"
+                        required
                       />
                     </div>
                     <div class="col-md-6">
@@ -923,6 +928,7 @@
                         placeholder="your last name"
                         class="form-control"
                         name="Last Name"
+                        required
                       />
                     </div>
                     <div class="col-12">
@@ -933,6 +939,7 @@
                         placeholder="your Email"
                         class="form-control"
                         name="Email"
+                        required
                       />
                     </div>
                     <div class="col-12">
@@ -943,9 +950,13 @@
                         class="form-select text-white"
                       >
                         <option value="General Inquiry">General Inquiry</option>
-                        <option value="General Inquiry">General Inquiry</option>
-                        <option value="General Inquiry">General Inquiry</option>
-                        <option value="General Inquiry">General Inquiry</option>
+                        <option value="Technical Support">
+                          Technical Support
+                        </option>
+                        <option value="Business/Freelance">
+                          Business / Freelance
+                        </option>
+                        <option value="Feedback">Feedback</option>
                       </select>
                     </div>
                     <div class="col-12">
@@ -956,20 +967,35 @@
                         rows="5"
                         placeholder="message"
                         class="form-control"
+                        required
                       ></textarea>
                     </div>
                     <div class="col-12 d-flex align-items-center gap-2">
-                      <input type="checkbox" id="subscribe" />
+                      <input
+                        type="checkbox"
+                        id="subscribe"
+                        name="Subscribe"
+                        value="Yes"
+                      />
                       <label for="subscribe" class="mb-0"
                         >Subscribe to our newsletter for gaming updates</label
                       >
                     </div>
                     <div class="col-12">
                       <button
+                        type="submit"
+                        id="submit-btn"
                         class="btn-shine bg-main w-100 px-4 py-2 rounded-3 border-0 fw-bold fs-5"
                       >
                         Send Message <i class="fa-solid fa-paper-plane"></i>
                       </button>
+                    </div>
+                    <div class="col-12">
+                      <div
+                        id="form-status"
+                        class="alert d-none"
+                        role="alert"
+                      ></div>
                     </div>
                   </div>
                 </form>
